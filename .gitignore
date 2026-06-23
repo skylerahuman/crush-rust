@@ -54,3 +54,8 @@ manpages/
 completions/crush.*sh
 .prettierignore
 .task
+
+
+# Added by cargo
+
+/target
